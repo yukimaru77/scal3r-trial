@@ -1,0 +1,168 @@
+=== Starting inference at Tue Apr 14 19:04:45 UTC 2026 ===
+19:04:48 Runtime config: (
+    block_size: 60
+    overlap_size: 30
+    use_loop: True
+    preprocess_workers: 32
+    max_align_points_per_frame: None
+    save_dpt: True
+    save_xyz: True
+    streaming_state: False
+    result_dir: /home/nonaka/work/scal3r-trial/outputs/garden
+    runtime_dir: /home/nonaka/work/scal3r-trial/outputs/garden/runtime
+    offload_batches: False
+    offload_outputs: False
+    probe_dir: 
+    stop_after_stage: 
+)
+19:04:53 Loaded checkpoint from                                                 
+         /home/nonaka/work/scal3r-trial/vendor/Scal3R/data/checkpoints/scal3r.pt
+19:04:54 Built release sampler: Scal3R                                          
+19:04:56 Preprocessing images 100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 29/29  0:00:01 < 0:00:00 435.9 it/s
+19:04:57 Loading image blocks 100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1  0:00:00 < 0:00:00 ? it/s
+19:04:57 Loading finished, 1 blocks are loaded from 30 images                   
+19:05:03 Extracting loop features 100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1  0:00:05 < 0:00:00 ? it/s
+19:05:03 Found 1 loop pairs, results saved to                                   
+         /home/nonaka/work/scal3r-trial/outputs/garden/runtime/loop_closures.txt
+19:05:03 Loop pair (29, 11) falls inside block 0, skipping pose-graph loop      
+         loading.                                                               
+         Found and loaded 0 loop closure blocks.                                
+         Loop closure blocks info: []                                           
+19:05:07 Forward DINOv2 embedder 100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1  0:00:03 < 0:00:00 ? it/s
+19:05:24 Forward aggregator 100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24/24  0:00:17 < 0:00:00 1.475 it/s
+19:05:25 Forward decoder 100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1  0:00:01 < 0:00:00 ? it/s
+19:05:25 Using sim3_wet for pose graph optimization                             
+19:05:25 Aligning adjacent blocks 100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1  0:00:00 < 0:00:00 ? it/s
+19:05:26 Getting aligned results 100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1  0:00:00 < 0:00:00 ? it/s
+19:05:26 Inference finished, time cost: 22.74s, memory usage: 9.38GB, frames: 30
+[ WARN:44@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:44@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:45@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:45@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:46@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:46@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:47@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:47@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:48@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:48@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:49@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:49@39.777] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:50@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:50@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:51@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:52@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:52@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:51@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:53@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:53@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:54@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:54@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:55@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:55@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:56@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:56@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:57@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:57@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:58@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:58@39.778] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:59@39.779] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:59@39.779] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:60@39.780] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:60@39.780] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:61@39.781] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:61@39.781] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:62@39.781] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:62@39.781] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:63@39.781] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:63@39.781] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:64@39.783] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:64@39.783] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:65@39.784] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:65@39.784] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:66@39.784] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:66@39.784] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:67@39.784] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:67@39.784] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:68@39.784] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:68@39.784] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:69@39.784] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:69@39.784] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:52@39.793] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:52@39.793] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:46@39.793] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:46@39.793] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:53@39.793] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:53@39.793] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+[ WARN:48@39.804] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:48@39.804] global loadsave.cpp:1140 imwrite_ An unsupported key(16) was specified and has been ignored.
+19:05:26  100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 30/30  0:00:00 < 0:00:00 ? it/s
+[ WARN:70@40.814] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:70@40.814] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:71@40.815] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:71@40.815] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:72@40.815] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:72@40.815] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:73@40.815] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:73@40.815] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:74@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:74@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:75@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:75@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:76@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:76@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:77@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:77@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:78@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:78@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:79@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:79@40.816] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:80@40.817] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:80@40.817] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:81@40.817] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:81@40.817] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:82@40.818] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:82@40.818] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:70@40.819] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:70@40.819] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:83@40.819] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:83@40.819] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:84@40.819] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:84@40.819] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:85@40.820] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:85@40.820] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:86@40.820] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:86@40.820] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:87@40.820] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:87@40.820] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:88@40.820] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:88@40.820] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:71@40.824] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:71@40.824] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:89@40.824] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:89@40.824] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:75@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:75@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:90@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:90@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:91@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:91@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:92@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:92@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:93@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:93@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:94@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:94@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:76@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:76@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+[ WARN:74@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(1) was specified and has been ignored.
+[ WARN:74@40.825] global loadsave.cpp:1140 imwrite_ An unsupported key(49) was specified and has been ignored.
+19:05:27  100% ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 30/30  0:00:00 < 0:00:00 ? it/s
+19:05:28 Results saved to /home/nonaka/work/scal3r-trial/outputs/garden         
+19:05:29 Backend command plan:                                                  
+         /home/nonaka/work/scal3r-trial/outputs/garden/runtime/run_plan.json    
+         Image count: 30                                                        
+         Executed: True                                                         
+
+real	0m44.511s
+user	1m0.124s
+sys	0m19.479s
