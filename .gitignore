@@ -1,0 +1,47 @@
+# Checkpoints (large model weights)
+vendor/Scal3R/data/checkpoints/
+
+# Inference outputs (large, reproducible)
+outputs/
+
+# Sample images (downloaded data, not source)
+data/samples/*/images/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Conda environments
+.conda/
+*.conda
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs (keep structure but not content)
+# runs/ is committed for structure, but large logs should be avoided
+
+# Temporary extraction
+/tmp/
+
+# uv cache
+.uv/
+
+# HuggingFace cache
+.cache/

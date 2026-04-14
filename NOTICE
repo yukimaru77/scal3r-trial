@@ -1,0 +1,41 @@
+NOTICE — Third-Party Attributions
+
+This repository (scal3r-trial) is a reproduction trial of Scal3R for GB10/aarch64.
+It does not contain upstream source code directly; it references Scal3R as a submodule.
+
+## Scal3R (CVPR 2026 Highlight)
+
+Upstream repository: https://github.com/zju3dv/Scal3R
+Paper: https://arxiv.org/abs/2604.08542
+
+Authors: Tao Xie, Peishan Yang, Yudong Jin, Yingfeng Cai, Wei Yin, Weiqiang Ren,
+         Qian Zhang, Wei Hua, Sida Peng, Xiaoyang Guo, Xiaowei Zhou
+
+Citation:
+  @misc{xie2026scal3rscalabletesttimetraining,
+    title={Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction},
+    author={Tao Xie and Peishan Yang and Yudong Jin and Yingfeng Cai and Wei Yin
+            and Weiqiang Ren and Qian Zhang and Wei Hua and Sida Peng
+            and Xiaoyang Guo and Xiaowei Zhou},
+    year={2026},
+    eprint={2604.08542},
+    archivePrefix={arXiv},
+    primaryClass={cs.CV},
+    url={https://arxiv.org/abs/2604.08542},
+  }
+
+## Key Dependencies (upstream acknowledgments)
+
+Scal3R builds on and benefits from:
+
+- **VGGT** — https://github.com/facebookresearch/vggt
+- **VGGT-Long** — https://github.com/DengKaiCQ/VGGT-Long
+- **LaCT** — https://github.com/a1600012888/LaCT
+- **DINO-SALAD** — https://github.com/serizba/salad
+  - Checkpoint: https://github.com/serizba/salad/releases/download/v1.0.0/dino_salad.ckpt
+
+## Mip-NeRF 360 Dataset (sample data)
+
+The sample images in data/samples/garden/ are derived from the Mip-NeRF 360 dataset.
+Source: https://jonbarron.info/mipnerf360/
+Download: https://storage.googleapis.com/gresearch/refraw360/360_v2.zip
